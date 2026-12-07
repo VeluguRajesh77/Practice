@@ -1,0 +1,48 @@
+20 HTML-Only Project Names
+1. Personal Portfolio Website
+2. Student Registration Form
+3. Online Resume
+4. Restaurant Menu Page
+5. College Website
+6. Hospital Information Page
+7. Travel Booking Page
+8. Online Shopping Page
+9. Login Form
+10. RegistratioAn Form
+11. Contact Us Page
+12. Photo Gallery
+13. Online Course Website
+14. Job Application Form
+15. Event Invitation Page
+16. Product Details Page
+17. Hotel Booking Form
+18. Newspaper Website
+19. Online Exam Page
+20. Feedback Form
+
+
+
+Module 1: Employee Login
+- Employee registration
+- Login and logout
+- Employee dashboard
+- Profile management
+- Role-based access (Employee / Manager / HR)
+Module 2: Apply Leave
+- Apply for leave
+- Select leave type
+- Start date and end date
+- Enter leave reason
+- Upload supporting document
+- Check leave application status
+Module 3: Leave Approval
+- Manager/HR login
+- View pending leave requests
+- Approve leave
+- Reject leave
+- Add approval remarks
+Module 4: Leave History
+- View previous leave requests
+- Pending, approved and rejected status
+- Monthly leave report
+- Employee-wise leave history
