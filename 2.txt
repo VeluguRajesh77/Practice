@@ -1,0 +1,52 @@
+Python coding tracker
+0/40
+Level 1 – Basic
+[ ] 1. Reverse a number
+[ ] 2. Palindrome number
+[ ] 3. Armstrong number
+[ ] 4. Prime number
+[ ] 5. Fibonacci series
+[ ] 6. Factorial of a number
+[ ] 7. Sum of digits
+[ ] 8. Count digits
+[ ] 9. Find even and odd numbers
+[ ] 10. Find the largest of three numbers
+
+
+Level 2 – Strings and Lists
+[ ] 11. Reverse a string
+[ ] 12. Check string palindrome
+[ ] 13. Count vowels and consonants
+[ ] 14. Remove duplicate characters
+[ ] 15. Find the second-largest number
+[ ] 16. Find duplicate elements in a list
+[ ] 17. Find missing number in an array
+[ ] 18. Find frequency of elements
+[ ] 19. Two Sum problem
+[ ] 20. Move all zeros to the end
+
+
+Level 3 – Intermediate
+[ ] 21. Two Sum variationsssss
+[ ] 22. Maximum subarray sum
+[ ] 23. Merge two sorted arrays
+[ ] 24. Rotate an array
+[ ] 25. Binary search
+[ ] 26. Find common elements in arrays
+[ ] 27. Anagram checking
+[ ] 28. Longest substring without repeating characters
+[ ] 29. Majority element
+[ ] 30. Stock buy and sell
+
+
+Level 4 – Advanced DSA
+[ ] 31. Candy problem – Greedy
+[ ] 32. Coin change
+[ ] 33. 0/1 Knapsack
+[ ] 34. Longest common subsequence
+[ ] 35. Longest increasing subsequence
+[ ] 36. Climbing stairs
+[ ] 37. Number of islands
+[ ] 38. Shortest path in a graph
+[ ] 39. N-Queens problem
+[ ] 40. Subsets using backtracking
