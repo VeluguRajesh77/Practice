@@ -1,0 +1,47 @@
+ 
+What is python..?
+Python is a high-level, interpreted programming language known for its simplicity and readability.
+It is widely used in various domains such as web development, data science, machine learning, automation, and more.
+Python emphasizes code readability with its clear syntax and uses indentation to define code blocks.
+Key Features:
+Easy to Learn: Python has a simple and straightforward syntax.
+Interpreted: No need for compilation; you can run the code directly.
+Versatile: Supports multiple programming paradigms (procedural, object-oriented, functional).
+Extensive Libraries: Comes with built-in libraries for a wide range of tasks (e.g., NumPy for data science, Flask for web development).
+
+Community Support: Large and active community for guidance and resources.
+Datatypes:-
+ datatype are classified into two type:-
+ 1. single Value Datatypes--> assigning the single value to single variable is SVDT.
+ 2. Collection Datatype Or Multivalued Datatype-->it is the process of storing the multiple values to a variable is known as MVDT
+
+1. single Value Datatypes--> int, float ,string, Boolean
+1.int-->Integer is nothing but real number with out decimal point, it includes the both positive and Negative numbers. Default=0
+2 Float--> Float datatype is nothing is real number with  the decimal points it includes the both positive and negative numbers Default=0.0
+
+   2. Collection Datatype Or Multivalued Datatype
+it is the process of storing the multiple values to a variable is known as MVDT
+it can be classified into  5 types-->1.String 2.List 3.Tuple 4.Set 5.Dictionary
+1.String(str())-->String is a collection of Characters ,characters is nothing but an  alphabets ,digits ,numbers, special characters.
+## String is default value is " "--> Empty String.
+Len(): it is used to get the length  of the collection .Syntax:- Len(var_name)
+if we want access complete values together we  will call  (varable_name)
+if we want access or extract single characters or values from string we will be using indexing.
+indexing()-->indexing is the phenomenon of giving ,sub address to each and  every block of memory present  inside the collection.
+indexing classified into two types-positive indexing, negative indexing.
+1.postive indexing--> it is a phenomenon of giving positive address to each and every block of memory present inside the collection.
+## in case of positive indexing we will be traversing from left to right i.e. 0 to infinity. Syntax-->var[index-position].
+2.negative indexing-->it is a phenomenon of giving positive address to each and every block of memory present inside the collection.
+## in case of negative indexing we will be traversing from right to left i.e. -1 to -(infinity).
+Mutable Collection--> it is a  possible to modify the collection that is known as mutable  collection.
+Immutable Collection--> it is not  possible to modify the collection that is known as mutable  collection.
+ordered datatype--> output of the collection is same as input of the collection that is known as ordered datatype.
+unordered datatype--> output of the collection is  not same as input of the collection that is known as ordered datatype.
+Implicit Conversion (Automatic):-  The programming language automatically converts one data type to another.
+Explicit Conversion (Manual):- The programmer converts the data type using functions like int(), float(), str(), etc.
+
+
+Collections:-
+
+Python provides several built-in collection data types that are used to store and organize data.
+The most commonly used collections are Lists, Tuples, Sets, and Dictionaries.
